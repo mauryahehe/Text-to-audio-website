@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://text-to-audio-website.vercel.app/sitemap.xml
